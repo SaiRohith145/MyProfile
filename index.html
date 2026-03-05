@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sai Rohith Maddla | Senior Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sai Rohith Maddla - Senior React Native & Software Developer with 4+ years of experience building high-quality mobile and web applications."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              outfit: ["Outfit", "sans-serif"],
+              inter: ["Inter", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                400: "#818cf8",
+                500: "#6366f1",
+                600: "#4f46e5",
+                700: "#4338ca",
+              },
+              accent: { 400: "#a78bfa", 500: "#8b5cf6" },
+              surface: { 800: "#1e1b4b", 900: "#0f0a2e", 950: "#080520" },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-surface-950 text-gray-200 font-inter antialiased">
+    <!-- Navbar -->
+    <nav
+      id="navbar"
+      class="fixed top-0 w-full z-50 transition-all duration-500 bg-surface-950/80 backdrop-blur-xl border-b border-white/5"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <a
+          href="#"
+          class="font-outfit font-bold text-2xl bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent"
+          >SR</a
+        >
+        <div class="hidden md:flex items-center gap-8">
+          <a
+            href="#about"
+            class="nav-link text-sm text-gray-400 hover:text-white transition-colors"
+            >About</a
+          >
+          <a
+            href="#experience"
+            class="nav-link text-sm text-gray-400 hover:text-white transition-colors"
+            >Experience</a
+          >
+          <a
+            href="#skills"
+            class="nav-link text-sm text-gray-400 hover:text-white transition-colors"
+            >Skills</a
+          >
+          <a
+            href="#projects"
+            class="nav-link text-sm text-gray-400 hover:text-white transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#education"
+            class="nav-link text-sm text-gray-400 hover:text-white transition-colors"
+            >Education</a
+          >
+          <a
+            href="#contact"
+            class="nav-link px-5 py-2 bg-primary-600 hover:bg-primary-500 rounded-full text-sm font-medium transition-all hover:shadow-lg hover:shadow-primary-600/25"
+            >Contact</a
+          >
+        </div>
+        <button id="menuBtn" class="md:hidden text-white text-xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3">
+        <a href="#about" class="block text-gray-400 hover:text-white py-2"
+          >About</a
+        >
+        <a href="#experience" class="block text-gray-400 hover:text-white py-2"
+          >Experience</a
+        >
+        <a href="#skills" class="block text-gray-400 hover:text-white py-2"
+          >Skills</a
+        >
+        <a href="#projects" class="block text-gray-400 hover:text-white py-2"
+          >Projects</a
+        >
+        <a href="#education" class="block text-gray-400 hover:text-white py-2"
+          >Education</a
+        >
+        <a href="#contact" class="block text-gray-400 hover:text-white py-2"
+          >Contact</a
+        >
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="hero"
+      class="relative min-h-screen flex items-center overflow-hidden"
+    >
+      <div class="absolute inset-0 z-0">
+        <img
+          src="assets/hero-bg.png"
+          alt=""
+          class="w-full h-full object-cover opacity-40"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-surface-950/60 via-surface-950/80 to-surface-950"
+        ></div>
+      </div>
+      <div class="absolute inset-0 overflow-hidden z-0" id="particles"></div>
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-6 py-32 flex flex-col lg:flex-row items-center gap-12 w-full"
+      >
+        <div class="flex-1 text-center lg:text-left">
+          <p
+            class="text-primary-400 font-medium mb-3 tracking-wider uppercase text-sm animate-fade-in"
+          >
+            Hello, I'm
+          </p>
+          <h1
+            class="font-outfit font-800 text-5xl md:text-7xl leading-tight mb-4 animate-fade-in-up"
+          >
+            Sai Rohith<br /><span
+              class="bg-gradient-to-r from-primary-400 via-accent-400 to-primary-400 bg-clip-text text-transparent"
+              >Maddla</span
+            >
+          </h1>
+          <p
+            class="text-xl md:text-2xl text-gray-400 mb-6 animate-fade-in-up delay-100"
+          >
+            Senior React Native & Software Developer
+          </p>
+          <p
+            class="text-gray-500 max-w-xl mb-8 leading-relaxed animate-fade-in-up delay-200"
+          >
+            Mobile Developer with 4+ years of experience building high-quality
+            mobile and web applications using React Native, React, Redux, and
+            Firebase.
+          </p>
+          <div
+            class="flex flex-wrap gap-4 justify-center lg:justify-start animate-fade-in-up delay-300"
+          >
+            <a
+              href="#contact"
+              class="px-8 py-3 bg-gradient-to-r from-primary-600 to-accent-500 rounded-full font-medium hover:shadow-xl hover:shadow-primary-600/30 transition-all hover:-translate-y-0.5"
+              >Get In Touch</a
+            >
+            <a
+              href="#experience"
+              class="px-8 py-3 border border-white/10 rounded-full font-medium hover:bg-white/5 transition-all hover:-translate-y-0.5"
+              >View Work</a
+            >
+          </div>
+          <div
+            class="flex gap-5 mt-8 justify-center lg:justify-start animate-fade-in-up delay-400"
+          >
+            <a
+              href="https://github.com/SaiRohith145"
+              target="_blank"
+              class="text-gray-500 hover:text-primary-400 transition-colors text-xl"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/sai-rohith-maddla-290948130/"
+              target="_blank"
+              class="text-gray-500 hover:text-primary-400 transition-colors text-xl"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="mailto:m.sairohith145@gmail.com"
+              class="text-gray-500 hover:text-primary-400 transition-colors text-xl"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div class="flex-shrink-0 animate-float">
+          <div class="relative">
+            <div
+              class="absolute -inset-4 bg-gradient-to-r from-primary-600 to-accent-500 rounded-full blur-2xl opacity-30"
+            ></div>
+            <img
+              src="assets/avatar.png"
+              alt="Sai Rohith"
+              class="relative w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-2 border-white/10 shadow-2xl"
+            />
+          </div>
+        </div>
+      </div>
+      <a
+        href="#about"
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-gray-500"
+        ><i class="fas fa-chevron-down text-xl"></i
+      ></a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2
+          class="section-title font-outfit font-bold text-4xl text-center mb-16"
+        >
+          About
+          <span
+            class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent"
+            >Me</span
+          >
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="glass-card p-8 rounded-2xl text-center group hover:-translate-y-2 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 rounded-xl bg-primary-600/20 flex items-center justify-center text-primary-400 text-2xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3 class="font-outfit font-semibold text-lg mb-2">
+              Mobile Development
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Expert in React Native, building cross-platform apps for iOS &
+              Android with native performance.
+            </p>
+          </div>
+          <div
+            class="glass-card p-8 rounded-2xl text-center group hover:-translate-y-2 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 rounded-xl bg-accent-500/20 flex items-center justify-center text-accent-400 text-2xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-code"></i>
+            </div>
+            <h3 class="font-outfit font-semibold text-lg mb-2">
+              Web Development
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Building responsive web apps with React.js, Redux, and modern
+              frontend technologies.
+            </p>
+          </div>
+          <div
+            class="glass-card p-8 rounded-2xl text-center group hover:-translate-y-2 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 rounded-xl bg-primary-600/20 flex items-center justify-center text-primary-400 text-2xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3 class="font-outfit font-semibold text-lg mb-2">Performance</h3>
+            <p class="text-gray-500 text-sm">
+              Optimizing app performance, minimizing size, and ensuring seamless
+              user experiences.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 relative bg-surface-900/30">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2
+          class="section-title font-outfit font-bold text-4xl text-center mb-16"
+        >
+          Work
+          <span
+            class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent"
+            >Experience</span
+          >
+        </h2>
+        <div class="relative">
+          <div
+            class="absolute left-8 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary-600 via-accent-500 to-transparent"
+          ></div>
+
+          <!-- Job 1 -->
+          <div class="relative mb-12 md:ml-0 ml-16">
+            <div class="md:flex md:items-start">
+              <div class="md:w-1/2 md:pr-12 md:text-right">
+                <span class="text-primary-400 font-medium text-sm"
+                  >Feb 2024 — Present</span
+                >
+              </div>
+              <div
+                class="absolute left-6 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary-500 border-4 border-surface-950 z-10 mt-1"
+              ></div>
+              <div class="md:w-1/2 md:pl-12">
+                <div
+                  class="glass-card p-6 rounded-2xl hover:-translate-y-1 transition-all duration-300"
+                >
+                  <h3 class="font-outfit font-bold text-lg">
+                    Senior Software Developer
+                  </h3>
+                  <p class="text-primary-400 font-medium text-sm mb-3">
+                    Innovatechs Technology Solutions, Hyderabad
+                  </p>
+                  <div class="space-y-3 text-sm text-gray-400">
+                    <div>
+                      <p class="text-white font-medium mb-1">MOEI APP</p>
+                      <p>
+                        Collaborated with Ministry of Energy & Infrastructure,
+                        UAE to develop mobile screens in React Native. Ensured
+                        seamless UX for individual & corporate customers.
+                      </p>
+                    </div>
+                    <div>
+                      <p class="text-white font-medium mb-1">
+                        TAQA Water Solutions
+                      </p>
+                      <p>
+                        Built internal management web app with React & Ant
+                        Design. Created dashboards for water usage and
+                        performance analysis.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 2 -->
+          <div class="relative mb-12 md:ml-0 ml-16">
+            <div class="md:flex md:items-start">
+              <div class="md:w-1/2 md:pr-12 md:text-right">
+                <span class="text-primary-400 font-medium text-sm"
+                  >Nov 2021 — Feb 2024</span
+                >
+              </div>
+              <div
+                class="absolute left-6 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-500 border-4 border-surface-950 z-10 mt-1"
+              ></div>
+              <div class="md:w-1/2 md:pl-12">
+                <div
+                  class="glass-card p-6 rounded-2xl hover:-translate-y-1 transition-all duration-300"
+                >
+                  <h3 class="font-outfit font-bold text-lg">
+                    Software Developer
+                  </h3>
+                  <p class="text-accent-400 font-medium text-sm mb-3">
+                    Voltuswave Technologies India Pvt.Ltd, Hyderabad
+                  </p>
+                  <div class="space-y-3 text-sm text-gray-400">
+                    <div>
+                      <p class="text-white font-medium mb-1">
+                        Voltussprint App
+                      </p>
+                      <p>
+                        Developed a no-code app in React Native. Architected the
+                        framework for scalability. Integrated Firebase, GraphQL,
+                        Google Maps.
+                      </p>
+                    </div>
+                    <div>
+                      <p class="text-white font-medium mb-1">Wehouse App</p>
+                      <p>
+                        Built a construction management app in React Native with
+                        exemplary UI/UX design and seamless user experience.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2
+          class="section-title font-outfit font-bold text-4xl text-center mb-16"
+        >
+          Technical
+          <span
+            class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent"
+            >Skills</span
+          >
+        </h2>
+        <div
+          class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"
+          id="skillsGrid"
+        ></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 relative bg-surface-900/30">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2
+          class="section-title font-outfit font-bold text-4xl text-center mb-16"
+        >
+          Featured
+          <span
+            class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent"
+            >Projects</span
+          >
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 relative">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <h2 class="section-title font-outfit font-bold text-4xl mb-16">
+          Education
+        </h2>
+        <div
+          class="glass-card p-8 rounded-2xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-16 h-16 mx-auto mb-4 rounded-full bg-primary-600/20 flex items-center justify-center text-primary-400 text-2xl"
+          >
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3 class="font-outfit font-bold text-xl mb-1">
+            B.E — Electronics and Communication Engineering
+          </h3>
+          <p class="text-primary-400 font-medium">
+            RMK Engineering College, Kavaripettai
+          </p>
+          <p class="text-gray-500 text-sm mt-1">06/2016 — 09/2020</p>
+          <p class="mt-3 text-gray-400">
+            GPA: <span class="text-white font-semibold">7.33</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 relative bg-surface-900/30">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2
+          class="section-title font-outfit font-bold text-4xl text-center mb-16"
+        >
+          Get In
+          <span
+            class="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent"
+            >Touch</span
+          >
+        </h2>
+        <div class="grid md:grid-cols-1 gap-8">
+          <div class="space-y-6">
+            <p class="text-gray-400 leading-relaxed">
+              I'm always open to discussing new projects, creative ideas, or
+              opportunities to be part of your vision. Feel free to reach out!
+            </p>
+            <div class="space-y-4">
+              <a
+                href="mailto:m.sairohith145@gmail.com"
+                class="flex items-center gap-4 glass-card p-4 rounded-xl hover:-translate-y-1 transition-all group"
+              >
+                <div
+                  class="w-12 h-12 rounded-lg bg-primary-600/20 flex items-center justify-center text-primary-400 group-hover:scale-110 transition-transform"
+                >
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">Email</p>
+                  <p class="text-sm">m.sairohith145@gmail.com</p>
+                </div>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/sai-rohith-maddla-290948130/"
+                target="_blank"
+                class="flex items-center gap-4 glass-card p-4 rounded-xl hover:-translate-y-1 transition-all group"
+              >
+                <div
+                  class="w-12 h-12 rounded-lg bg-primary-600/20 flex items-center justify-center text-primary-400 group-hover:scale-110 transition-transform"
+                >
+                  <i class="fab fa-linkedin"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">LinkedIn</p>
+                  <p class="text-sm">sai-rohith-maddla</p>
+                </div>
+              </a>
+              <a
+                href="https://github.com/SaiRohith145"
+                target="_blank"
+                class="flex items-center gap-4 glass-card p-4 rounded-xl hover:-translate-y-1 transition-all group"
+              >
+                <div
+                  class="w-12 h-12 rounded-lg bg-accent-500/20 flex items-center justify-center text-accent-400 group-hover:scale-110 transition-transform"
+                >
+                  <i class="fab fa-github"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500">GitHub</p>
+                  <p class="text-sm">SaiRohith145</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- <form id="contactForm" class="glass-card p-8 rounded-2xl space-y-5">
+            <div>
+              <label class="block text-sm text-gray-400 mb-1">Name</label
+              ><input
+                type="text"
+                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary-500 transition-colors"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label class="block text-sm text-gray-400 mb-1">Email</label
+              ><input
+                type="email"
+                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary-500 transition-colors"
+                placeholder="your@email.com"
+              />
+            </div>
+            <div>
+              <label class="block text-sm text-gray-400 mb-1">Message</label
+              ><textarea
+                rows="4"
+                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary-500 transition-colors resize-none"
+                placeholder="Your message..."
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full py-3 bg-gradient-to-r from-primary-600 to-accent-500 rounded-xl font-medium hover:shadow-lg hover:shadow-primary-600/25 transition-all hover:-translate-y-0.5"
+            >
+              Send Message
+            </button>
+          </form> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-white/5">
+      <div
+        class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4"
+      >
+        <p class="text-gray-500 text-sm">
+          &copy; 2026 Sai Rohith Maddla. All rights reserved.
+        </p>
+        <div class="flex gap-5">
+          <a
+            href="https://github.com/SaiRohith145"
+            target="_blank"
+            class="text-gray-500 hover:text-primary-400 transition-colors"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/sai-rohith-maddla-290948130/"
+            target="_blank"
+            class="text-gray-500 hover:text-primary-400 transition-colors"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a
+            href="mailto:m.sairohith145@gmail.com"
+            class="text-gray-500 hover:text-primary-400 transition-colors"
+            ><i class="fas fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
